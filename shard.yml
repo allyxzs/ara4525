@@ -1,0 +1,10 @@
+name: ara4525
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Tabletop RPG Planner — Local tabletop rpg planner with goals, tasks, deadlines and on-device reminders (ARA 4525, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4525:
+    main: src/main.cr
